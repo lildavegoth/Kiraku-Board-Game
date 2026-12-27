@@ -1,4 +1,5 @@
-name: Auto-unzip
+name: auto-unzip
+
 on:
   push:
     paths: ["**/*.zip"]
@@ -14,6 +15,9 @@ jobs:
       - uses: postleo/unzipp@v1
         with:
           pattern: "**/*.zip"
+          destination: "."
+          flatten: "true"
+          strip-components: "1"      # optional: remove a wrapper folder inside the zip
           delete-zip: "true"
           commit: "true"
           commit-message: "chore: unzip archive [skip ci]"
