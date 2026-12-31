@@ -17,7 +17,7 @@ jobs:
           pattern: "**/*.zip"
           destination: "."
           flatten: "true"
-          strip-components: "1"      # optional: remove a wrapper folder inside the zip
+          strip-components: "1"
           delete-zip: "true"
           commit: "true"
           commit-message: "chore: unzip archive [skip ci]"
